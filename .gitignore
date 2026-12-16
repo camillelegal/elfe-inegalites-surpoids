@@ -1,0 +1,12 @@
+# Seuls le code et la documentation sont versionnés.
+*
+!*/
+!*.R
+!*.Rmd
+!*.sas
+!README.md
+!.gitignore
+data/
+output/
+.Rproj.user/
+*_files/
